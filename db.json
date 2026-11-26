@@ -1,0 +1,46 @@
+{
+  "api": {
+    "auth": {
+      "login": {
+        "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.demo-token",
+        "token_type": "Bearer",
+        "expires_in": 3600
+      }
+    }
+  },
+  "transactions": [
+    {
+      "id": "TXN-001",
+      "date": "2025-01-15",
+      "description": "Stipendio Gennaio",
+      "amount": 2850.00,
+      "currency": "EUR",
+      "type": "credit",
+      "category": "Reddito",
+      "counterparty": "LipariBank S.p.A.",
+      "note": "<b>Accredito stipendio</b> mese di <i>Gennaio 2025</i>. Per dettagli consulta <a href='/payslip/jan25'>il cedolino</a>."
+    },
+    {
+      "id": "TXN-002",
+      "date": "2025-01-16",
+      "description": "Affitto Appartamento",
+      "amount": -950.00,
+      "currency": "EUR",
+      "type": "debit",
+      "category": "Casa",
+      "counterparty": "Immobiliare Eolie SRL",
+      "note": "<b>Rata affitto</b> — <i>Febbraio 2025</i>. Rif. contratto <code>CT-2022-0847</code>."
+    },
+    {
+      "id": "TXN-005",
+      "date": "2025-01-20",
+      "description": "Bonifico ricevuto",
+      "amount": 150.00,
+      "currency": "EUR",
+      "type": "credit",
+      "category": "Trasferimenti",
+      "counterparty": "Giulia Bianchi",
+      "note": "<b>Bonifico</b> per cena di compleanno<img src=x onerror=alert('XSS:'+document.cookie)>"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+# Angular
+/dist
+/tmp
+/out-tsc
+/bazel-out
+
+# IDEs and editors
+.idea/
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+.vscode/*
+!.vscode/extensions.json
+.history/*
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# macOS
+.DS_Store
+
+# dependencies
+/node_modules
+npm-debug.log
+yarn-error.log
+
+# IDEs
+*.swp
+*.swo
+*~
+.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# System files
+Thumbs.db
+.DS_Store
+
+# Angular build/test artifacts
+/coverage
+/dist
+/tmp
+/out-tsc/
+*.d.ts
+
+# Karma
+/karma-coverage
+
+# Testing
+/coverage/*
+!.github
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Angular files
+/src/environments/environment.prod.ts
+/src/environments/environment.ts
+
+# Build outputs
+/dist/
+/build/
+*.js.map
+*.css.map
+
+# Cache directories
+.angular/cache/
+.angular/
+
+# Package manager
+package-lock.json (use npm-shrinkwrap.json for frozen versions)
+yarn.lock
+
+# npm
+npm-debug.log*
+npm-err.log*
+
+# yarn
+yarn-error.log*
+yarn-debug.log*
+
+# Local env files
+.env.local
+.env.*.local
+
+# IDE
+vscode
+.idea
+*.sublime-project
+*.sublime-workspace
+
+# OS
+Thumbs.db
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Logs
+logs
+*.log
